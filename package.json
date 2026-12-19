@@ -1,0 +1,20 @@
+{
+  "name": "night-scout",
+  "version": "1.0.0",
+  "description": "Night Scout — two Omega agents that score job listings overnight and leave a morning report. Built for the WeMakeDevs Night Shift hackathon.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node shift.mjs start",
+    "resume": "node shift.mjs resume",
+    "overnight": "node shift.mjs overnight",
+    "dashboard": "node shift.mjs serve",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.0.1",
+    "@future-agi/omega-memory": "1.0.1",
+    "@future-agi/omega-sdk": "1.0.1"
+  }
+}

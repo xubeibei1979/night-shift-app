@@ -1,0 +1,5 @@
+{"at":"2026-12-19T09:34:11.426Z","event":"shift_started","hours":6,"intervalMin":15}
+{"at":"2026-12-19T09:34:11.548Z","event":"pass_finished","pass":1,"runId":"pass-2026-12-19T09-34-11","status":"succeeded"}
+{"at":"2026-12-19T09:49:11.882Z","event":"pass_finished","pass":2,"runId":"pass-2026-12-19T09-49-11","status":"succeeded"}
+{"at":"2026-12-19T10:06:44.049Z","event":"shift_started","hours":6,"intervalMin":15}
+{"at":"2026-12-19T10:06:44.171Z","event":"pass_finished","pass":1,"runId":"pass-2026-12-19T10-06-44","status":"succeeded"}

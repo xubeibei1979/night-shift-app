@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Scout — Morning Report</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; background: #0b1020; color: #e8ecf8; }
+  h1 { font-size: 1.6rem; } .sub { color: #9aa7c7; }
+  select { background: #161d38; color: inherit; border: 1px solid #2b3763; border-radius: 8px; padding: .5rem; }
+  pre { white-space: pre-wrap; background: #111831; border: 1px solid #232e57; border-radius: 12px; padding: 1.25rem; line-height: 1.55; }
+</style>
+</head>
+<body>
+<h1>🌙 Night Scout — Morning Report</h1>
+<p class="sub">Two Omega agents scored the listings while you slept. Pick a run:</p>
+<select id="runs" aria-label="Run"></select>
+<pre id="report">Loading…</pre>
+<script>
+const sel = document.getElementById('runs');
+const pre = document.getElementById('report');
+async function load(name) {
+  pre.textContent = await (await fetch('/api/report/' + encodeURIComponent(name))).text();
+}
+fetch('/api/reports').then(r => r.json()).then(files => {
+  sel.innerHTML = files.map(f => `<option>${f}</option>`).join('') || '<option>no runs yet</option>';
+  if (files.length) load(files[0]);
+});
+sel.addEventListener('change', () => load(sel.value));
+</script>
+</body>
+</html>

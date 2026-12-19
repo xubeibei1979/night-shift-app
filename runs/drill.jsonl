@@ -1,0 +1,11 @@
+{"at":"2026-12-19T09:33:44.246Z","event":"run_started","runId":"drill","model":"echo","listingsPath":"data/listings.json"}
+{"at":"2026-12-19T09:33:44.269Z","event":"checkpoint","completed":["input"]}
+{"at":"2026-12-19T09:33:44.280Z","event":"checkpoint","completed":["input","scout"]}
+{"at":"2026-12-19T09:33:44.280Z","event":"drill_pause","note":"Scout step checkpointed. Kill this process now (Ctrl+C / SIGKILL), then run: node shift.mjs resume <runId>"}
+{"at":"2026-12-19T09:33:52.065Z","event":"run_resumed","runId":"drill","model":"echo"}
+{"at":"2026-12-19T09:33:52.139Z","event":"checkpoint","completed":["input","scout","analyse"]}
+{"at":"2026-12-19T09:33:52.147Z","event":"checkpoint","completed":["input","scout","analyse","review"]}
+{"at":"2026-12-19T09:33:52.162Z","event":"checkpoint","completed":["input","scout","analyse","review","publish"]}
+{"at":"2026-12-19T09:33:52.166Z","event":"checkpoint","completed":["input","scout","analyse","review","publish","final"]}
+{"at":"2026-12-19T09:33:52.168Z","event":"checkpoint","completed":["input","scout","analyse","review","publish","final"]}
+{"at":"2026-12-19T09:33:52.169Z","event":"run_finished","runId":"drill","status":"succeeded","report":"runs/drill.md","resumed":true}
