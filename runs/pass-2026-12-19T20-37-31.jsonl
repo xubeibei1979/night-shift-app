@@ -1,0 +1,9 @@
+{"at":"2026-12-19T20:37:36.724Z","event":"run_started","runId":"pass-2026-12-19T20-37-31","model":"echo","listingsPath":"data/listings.json"}
+{"at":"2026-12-19T20:37:36.749Z","event":"checkpoint","completed":["input"]}
+{"at":"2026-12-19T20:37:36.762Z","event":"checkpoint","completed":["input","scout"]}
+{"at":"2026-12-19T20:37:36.813Z","event":"checkpoint","completed":["input","scout","analyse"]}
+{"at":"2026-12-19T20:37:36.857Z","event":"checkpoint","completed":["input","scout","analyse","review"]}
+{"at":"2026-12-19T20:37:36.892Z","event":"checkpoint","completed":["input","scout","analyse","review","publish"]}
+{"at":"2026-12-19T20:37:36.894Z","event":"checkpoint","completed":["input","scout","analyse","review","publish","final"]}
+{"at":"2026-12-19T20:37:36.896Z","event":"checkpoint","completed":["input","scout","analyse","review","publish","final"]}
+{"at":"2026-12-19T20:37:36.897Z","event":"run_finished","runId":"pass-2026-12-19T20-37-31","status":"succeeded","report":"runs/pass-2026-12-19T20-37-31.md"}
